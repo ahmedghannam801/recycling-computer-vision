@@ -1,0 +1,223 @@
+{
+  "test_size": 379,
+  "accuracy": 0.8364,
+  "macro_f1": 0.809,
+  "majority_class_accuracy": 0.2348,
+  "per_class": [
+    {
+      "class": "cardboard",
+      "support": 61,
+      "precision": 0.868,
+      "recall": 0.967,
+      "f1": 0.915
+    },
+    {
+      "class": "glass",
+      "support": 75,
+      "precision": 0.862,
+      "recall": 0.747,
+      "f1": 0.8
+    },
+    {
+      "class": "metal",
+      "support": 61,
+      "precision": 0.806,
+      "recall": 0.885,
+      "f1": 0.844
+    },
+    {
+      "class": "paper",
+      "support": 89,
+      "precision": 0.871,
+      "recall": 0.831,
+      "f1": 0.851
+    },
+    {
+      "class": "plastic",
+      "support": 73,
+      "precision": 0.838,
+      "recall": 0.849,
+      "f1": 0.844
+    },
+    {
+      "class": "trash",
+      "support": 20,
+      "precision": 0.6,
+      "recall": 0.6,
+      "f1": 0.6
+    }
+  ],
+  "confusion_matrix": [
+    [
+      59,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      56,
+      11,
+      1,
+      7,
+      0
+    ],
+    [
+      0,
+      3,
+      54,
+      0,
+      4,
+      0
+    ],
+    [
+      8,
+      1,
+      1,
+      74,
+      1,
+      4
+    ],
+    [
+      0,
+      3,
+      0,
+      4,
+      62,
+      4
+    ],
+    [
+      1,
+      2,
+      1,
+      4,
+      0,
+      12
+    ]
+  ],
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "top_confusions": [
+    {
+      "true": "glass",
+      "predicted": "metal",
+      "count": 11
+    },
+    {
+      "true": "paper",
+      "predicted": "cardboard",
+      "count": 8
+    },
+    {
+      "true": "glass",
+      "predicted": "plastic",
+      "count": 7
+    },
+    {
+      "true": "metal",
+      "predicted": "plastic",
+      "count": 4
+    },
+    {
+      "true": "paper",
+      "predicted": "trash",
+      "count": 4
+    },
+    {
+      "true": "plastic",
+      "predicted": "paper",
+      "count": 4
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "phase": "A",
+      "train_loss": 1.0158,
+      "val_loss": 0.7391,
+      "val_acc": 0.7177,
+      "val_macro_f1": 0.6771,
+      "seconds": 20.0
+    },
+    {
+      "epoch": 2,
+      "phase": "A",
+      "train_loss": 0.7022,
+      "val_loss": 0.5819,
+      "val_acc": 0.7784,
+      "val_macro_f1": 0.7474,
+      "seconds": 19.6
+    },
+    {
+      "epoch": 3,
+      "phase": "A",
+      "train_loss": 0.5597,
+      "val_loss": 0.564,
+      "val_acc": 0.7942,
+      "val_macro_f1": 0.7654,
+      "seconds": 19.8
+    },
+    {
+      "epoch": 4,
+      "phase": "B",
+      "train_loss": 0.403,
+      "val_loss": 0.4558,
+      "val_acc": 0.8496,
+      "val_macro_f1": 0.8349,
+      "seconds": 24.0
+    },
+    {
+      "epoch": 5,
+      "phase": "B",
+      "train_loss": 0.3044,
+      "val_loss": 0.458,
+      "val_acc": 0.8522,
+      "val_macro_f1": 0.838,
+      "seconds": 9.1
+    },
+    {
+      "epoch": 6,
+      "phase": "B",
+      "train_loss": 0.2379,
+      "val_loss": 0.4671,
+      "val_acc": 0.8522,
+      "val_macro_f1": 0.8329,
+      "seconds": 24.1
+    },
+    {
+      "epoch": 7,
+      "phase": "B",
+      "train_loss": 0.1791,
+      "val_loss": 0.4425,
+      "val_acc": 0.847,
+      "val_macro_f1": 0.8248,
+      "seconds": 23.3
+    },
+    {
+      "epoch": 8,
+      "phase": "B",
+      "train_loss": 0.134,
+      "val_loss": 0.4017,
+      "val_acc": 0.8707,
+      "val_macro_f1": 0.8579,
+      "seconds": 23.4
+    },
+    {
+      "epoch": 9,
+      "phase": "B",
+      "train_loss": 0.0975,
+      "val_loss": 0.4025,
+      "val_acc": 0.8734,
+      "val_macro_f1": 0.8659,
+      "seconds": 23.4
+    }
+  ]
+}
